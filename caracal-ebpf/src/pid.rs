@@ -153,7 +153,7 @@ fn patch_dirent_if_found(idx: u32, ctx: &mut DirentIteratorData) -> i64 {
             if !found {
                 ctx.d_reclen_prev = dirent.d_reclen;
             } else {
-                // patch succeded: now we update in dirent iterator  d_reclen_prev
+                // patch succeeded: now we update in dirent iterator  d_reclen_prev
                 ctx.d_reclen_prev += dirent.d_reclen;
             }
         }

@@ -163,7 +163,7 @@ async fn main() -> anyhow::Result<()> {
         HashMap::try_from(ebpf.take_map("MAP_SKIP").unwrap()).unwrap();
     let prog_ids = full_bpf_info.prog_ids;
     let map_ids = full_bpf_info.map_ids;
-    info!("=========== eBPF RESSOURCES ===========");
+    info!("=========== eBPF RESOURCES ===========");
     for p in prog_ids.clone() {
         info!("bpf prog: {p} -> hide")
     }
@@ -255,7 +255,7 @@ async fn main() -> anyhow::Result<()> {
             // setup pid/thread trees to hide
             let mut sys = System::new_all();
             let _ = sys.refresh_processes(ProcessesToUpdate::All, true);
-            info!("=========== PIDs RESSOURCES ===========");
+            info!("=========== PIDs RESOURCES ===========");
             for p in pid.iter() {
                 info!("pid: {p} -> hide");
                 hidden_pids_map
